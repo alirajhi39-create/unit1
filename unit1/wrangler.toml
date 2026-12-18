@@ -1,0 +1,11 @@
+# Cloudflare Pages configuration
+name = "history-lesson-g6"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Set these in the Pages dashboard → Settings → Variables and Secrets (recommended),
+# or uncomment for local `wrangler pages dev` testing:
+# [vars]
+# TEACHER_PASSWORD = "139613"
+# DATABASE_URL is a secret: wrangler pages secret put DATABASE_URL
